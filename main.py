@@ -6,7 +6,7 @@ Python 3 standard library only. No network, no randomness, no dependencies.
 
 import os
 
-ENTRY = "I started a band called 404 — we never play a gig, but our fans keep searching for us."
+ENTRY = "I started a band called 404 — our first gig sold out, but nobody could find the venue."
 
 
 def main() -> None:
